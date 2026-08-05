@@ -82,7 +82,7 @@ Codex weekly rate limit (7 days):
 
 Give an AI agent this additional instruction:
 
-> Split the task into subtasks. Immediately before each subtask, run `~/.local/bin/codex-weekly-limit-checker.py` and inspect fresh output. Proceed only when `remaining_percent > 20`. Otherwise save all current work, summarize what is complete, report the exact remaining percentage and `resets_at` and wait for further instructions. Pause if the helper fails and explain why it failed. Never claim the limit was checked unless the helper returned fresh output.
+> Split the task into subtasks. Immediately before each subtask, run `~/.local/bin/codex-weekly-limit-checker.py` and inspect fresh output. Proceed only when `remaining_percent > 20`. Otherwise save all current work, summarize what is complete, report the exact remaining percentage and `resets_at` and wait for further instructions. Pause if the helper fails and explain why it failed. Never claim the limit was checked unless the helper returned fresh output. Run the task with the needed permissions for this to work.
 
 ## License
 
