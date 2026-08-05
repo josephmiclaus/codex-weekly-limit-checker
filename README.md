@@ -2,6 +2,8 @@
 
 A helper that reads the current Codex weekly rate-limit window and reports its usage, remaining percentage and reset time.
 
+![Example output](docs/example-output.jpeg)
+
 ## Supported platforms
 
 The helper is designed to work on macOS, Linux and Windows when Python 3.7 or newer, a signed-in Codex installation and `codex app-server --stdio` are available.
