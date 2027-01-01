@@ -1,0 +1,27 @@
+{
+  "name": "codex-weekly-limit-checker",
+  "version": "1.0.0",
+  "description": "Check Codex weekly usage and stop protected work at a chosen remaining-usage threshold.",
+  "author": {
+    "name": "Joseph Miclaus"
+  },
+  "repository": "https://github.com/josephmiclaus/codex-weekly-limit-checker",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Weekly Limit Guard",
+    "shortDescription": "Check weekly usage and protect long tasks",
+    "longDescription": "See used and remaining Codex weekly usage in plain language, check the reset time, and optionally stop long-running work at safe lifecycle boundaries when a project reaches a chosen remaining-usage threshold.",
+    "developerName": "Joseph Miclaus",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "How much Codex weekly usage do I have left?",
+      "Protect this task and stop when I have 20% remaining.",
+      "When does my Codex weekly limit reset?"
+    ]
+  }
+}

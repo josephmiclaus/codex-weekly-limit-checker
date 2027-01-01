@@ -1,0 +1,45 @@
+{
+  "description": "Optional safe-boundary checks for protected Codex tasks.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/scripts/check-codex-weekly-limit.py\" --hook",
+            "command_windows": "py -3 \"%PLUGIN_ROOT%\\scripts\\check-codex-weekly-limit.py\" --hook",
+            "timeout": 35,
+            "statusMessage": "Checking protected Codex usage"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/scripts/check-codex-weekly-limit.py\" --hook",
+            "command_windows": "py -3 \"%PLUGIN_ROOT%\\scripts\\check-codex-weekly-limit.py\" --hook",
+            "timeout": 35,
+            "statusMessage": "Checking protected Codex usage"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/scripts/check-codex-weekly-limit.py\" --hook",
+            "command_windows": "py -3 \"%PLUGIN_ROOT%\\scripts\\check-codex-weekly-limit.py\" --hook",
+            "timeout": 5,
+            "statusMessage": "Respecting the weekly usage guard"
+          }
+        ]
+      }
+    ]
+  }
+}
